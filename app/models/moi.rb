@@ -1,0 +1,2 @@
+class Moi < ApplicationRecord
+end
